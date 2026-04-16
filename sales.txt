@@ -1,0 +1,4 @@
+paracetamol,2,20.0
+paracetamol,1,10.0
+paracetamol,2,20.0
+paracetamol,3,30.0
